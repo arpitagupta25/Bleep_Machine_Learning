@@ -1,0 +1,7 @@
+lst=eval(input("Enter a list:"))
+lrg=max(lst)
+sml=min(lst)
+av=sum(lst)/len(lst)
+print("The largest number in the list is:",lrg)
+print("The smallest number in the list is:",sml)
+print("The average of the numbers in the list is:",av)
