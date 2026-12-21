@@ -24,7 +24,7 @@ It includes:
 ```text
 Machine-Learning-Program/
 │
-├── Assignments/
+├── Assignment/
 │   ├── Assignment_1/
 │   ├── Assignment_2/
 │   └── ...
