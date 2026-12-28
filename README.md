@@ -29,11 +29,6 @@ Machine-Learning-Program/
 │   ├── Assignment_2/
 │   └── ...
 │
-├── Projects/
-│   ├── Project_1/
-│   ├── Project_2/
-│   └── ...
-│
 ├── Practice/
 │   ├── Python_Basics/
 │   └── ...
